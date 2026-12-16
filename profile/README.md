@@ -1,0 +1,55 @@
+# > PORT 562_
+
+**Long Beach, California | Independent Hacker Collective**
+
+`[ STATUS: ONLINE ]` `[ EST. DEC 2026 ]`
+
+## Who We Are
+
+Port 562 is an independent hacker collective bringing
+together hackers, makers, developers, cybersecurity
+enthusiasts and curious minds of all skill levels.
+
+We believe curiosity is the foundation of innovation,
+and knowledge is best shared.
+
+## What We Do
+
+- Cybersecurity and ethical hacking
+- Capture the Flag (CTF) competitions
+- Software development and automation
+- Hardware hacking and electronics
+- Homelabs and networking
+- Artificial intelligence and emerging technologies
+- Collaborative projects
+- Technical workshops and community meetups
+
+## Behind the Name
+
+Port 562 represents three interconnected ideas:
+
+- **Port of Long Beach** — Our geographic identity.
+- **Network Ports** — Our technical identity.
+- **562 Area Code** — Our local community.
+
+## Our Values
+
+- Curiosity without barriers.
+- Collaboration over competition.
+- Ethical and responsible hacking.
+- Open knowledge sharing.
+- Inclusion at every skill level.
+
+## Community Status
+
+Port 562 is currently in its founding phase.
+We're establishing our community, building
+infrastructure and planning future activities.
+
+---
+
+**Your curiosity is your credential.**
+
+**Stay Curious. Hack Responsibly.**
+
+`> PORT 562_`
