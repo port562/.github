@@ -1,8 +1,18 @@
-# > PORT 562_
+<div align="center">
 
-**Long Beach, California | Independent Hacker Collective**
+  <img src="./logo.png" alt="Port 562 Logo" width="300">
 
-`[ STATUS: ONLINE ]` `[ EST. DEC 2026 ]`
+  <h3>Long Beach, California</h3>
+  <p>Independent Hacker Collective</p>
+
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=121212">
+  <img src="https://img.shields.io/badge/EST-DEC_2026-00FF41?style=for-the-badge&labelColor=121212">
+
+  <p><strong>Stay Curious. Hack Responsibly.</strong></p>
+
+</div>
+
+---
 
 ## Who We Are
 
