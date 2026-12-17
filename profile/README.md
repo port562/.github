@@ -56,6 +56,14 @@ Port 562 is currently in its founding phase.
 We're establishing our community, building
 infrastructure and planning future activities.
 
+## Community Roadmap
+
+Port 562 is building toward a sustainable, independent
+hacker collective through monthly meetups, technical
+workshops, collaborative projects, and our envisioned
+annual PORT//BREACH conference and CTF competition.
+
+[View our Community Roadmap](https://github.com/port562/.github/blob/main/ROADMAP.md)
 ---
 
 **Your curiosity is your credential.**
